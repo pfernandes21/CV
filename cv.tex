@@ -1,0 +1,152 @@
+\documentclass[11pt,a4paper,sans]{moderncv}
+
+% ModernCV themes
+\moderncvstyle{banking}
+\moderncvcolor{blue}
+
+% Character encoding
+\usepackage[utf8]{inputenc}
+
+% Adjust the page margins
+\usepackage[scale=0.85]{geometry}
+
+% Custom command for tech stack badges
+\newcommand{\techstack}[1]{%
+  \vspace{1mm}
+  \textcolor{color1}{\textbf{Tech Stack:}} \textit{#1}
+}
+
+% Personal data
+\name{Pedro}{Fernandes}
+\title{Software Engineer}
+\address{Lisbon, Portugal}
+\email{pedrocoelhofernandes@gmail.com}
+\social[linkedin]{pedromcf}
+\social[github]{pfernandes21}
+\extrainfo{Date of Birth: December 16, 1997}
+
+% Optional photo
+% \photo[64pt][0.4pt]{picture}
+
+\begin{document}
+
+\makecvtitle
+
+\section{Summary}
+Experienced software engineer with 5+ years of expertise in full-stack development, specializing in modern web technologies and cloud infrastructure. Passionate about building scalable applications and mentoring junior developers.
+
+\section{Technical Skills}
+
+\cvitem{Languages}{TypeScript, Python, C++}
+\cvitem{Frontend}{React, Vue.js, Streamlit}
+\cvitem{Backend}{FastAPI, Flask, Django, Express.js}
+\cvitem{Databases}{PostgreSQL, MongoDB, Redis, SQLite, AWS Redshift}
+\cvitem{Cloud \& DevOps}{AWS (S3, Redshift, EC2, RDS), Kubernetes, Docker, Terraform, ArgoCD, Grafana, CDKTF}
+\cvitem{Tools \& Other}{OAuth 2.0, OpenAPI, Embedded Systems, IoT}
+
+\section{Experience}
+
+\cventry{2023--Present}{Software Engineer}{Nortech AI}{Lisbon, Portugal}{}{
+\begin{itemize}
+\item Member of Nortech's software team, responsible for designing, building and maintaining the entire software stack enabling industrial IoT data collection via edge devices and providing analytics capabilities to clients
+\item Designed, built and maintained customer-facing APIs and SDKs
+\item Implemented a Data layer API using AWS S3 and AWS Redshift
+\item Designed and implemented an enterprise-level Authentication/Authorization system for the company's web applications
+\item Deployed and maintained an API gateway to manage authentication/authorization, network routing, load-balancing, rate-limiting, and scalability
+\item Deployed and maintained the company's cloud infrastructure
+\item Designed and implemented internal tools for monitoring application status, edge device status, and data integrity
+\item Designed and developed a workflow orchestration system for managing infrastructure resources, user resources, and edge device statuses
+\item Designed and developed a custom Grafana fork with dynamic branding and customizability for client-specific deployments
+\item Designed and developed a custom Grafana data source plugin that fetches data from the company's APIs for real-time visualization
+\item Developed an application capable of orchestrating Docker containers controlled via API
+\item \textbf{Key Achievements:}
+  \begin{itemize}
+  \item Created the company's first customer-facing APIs, enabling support for customers' custom use cases
+  \item Built enterprise Authentication/Authorization system securing all company web applications and APIs
+  \item Developed workflow orchestration system streamlining infrastructure and edge device management operations
+  \item Created custom Grafana solution enabling white-label deployments for multiple enterprise clients
+  \end{itemize}
+\end{itemize}
+\techstack{Typescript, Python, React, AWS (S3, Redshift, EC2, RDS), Docker, Kubernetes, PostgreSQL, SQLite, Grafana, Express.js,Terraform, CDKTF}
+}
+
+\newpage
+
+
+\cventry{2022--2023}{Backend Software Engineer}{Unbabel}{Lisbon, Portugal}{}{
+\begin{itemize}
+\item Member of the Integrations team, responsible for building and maintaining integrations leveraging Unbabel's language APIs that add translation capabilities to multiple platforms
+\item Maintainer of the language APIs, ensuring reliability, performance, and feature enhancements
+\item Managed Authentication/Authorization for customer-facing web applications and APIs, ensuring secure access control
+\item Built and maintained backend services supporting applications integrated with multiple CRMs (Salesforce, Zendesk, Intercom), serving tens of thousands of daily users
+\item Maintained frontend applications for integrated platforms
+\item Designed and implemented architectural specifications for current and new services
+\item Led full engineering lifecycle supported by ADRs and RFCs, including CI/CD, infrastructure, unit \& integration testing, deployment, monitoring and code reviews
+\item Participated in technical interviews for recruitment, assessing candidates' technical skills and suitability
+\item Served as point of contact between customers, support team, management, and leadership to define new features, products, and improvements
+\item Participated in the on-call rotation
+\item \textbf{Key Achievements:}
+  \begin{itemize}
+  \item Migrated all team's services from one Kubernetes cluster to another in AWS with minimal impact on customers' operations, maintaining 100\% uptime
+  \item Designed a new architecture for all backend services based on Plugin Architecture, increasing maintainability, extensibility, scalability and testability
+  \end{itemize}
+\end{itemize}
+\techstack{Python, FastAPI, Flask, Django, PostgreSQL, MongoDB, Redis, Vue.js, Kubernetes, Docker, ArgoCD, Bash, Grafana, Streamlit, OpenAPI}
+}
+
+\cventry{2021}{Software Engineer}{Infinera}{Lisbon, Portugal}{}{
+\begin{itemize}
+\item Member of the GX team, responsible for building and maintaining applications for network devices in fiber-optic networks
+\item Maintained the team's performance monitoring applications integrated into the devices
+\item Developed a frontend application that processes raw binary data from the devices and showcases it in time-based charts, greatly increasing monitoring capabilities over the devices
+\item \textbf{Key Achievements:}
+  \begin{itemize}
+  \item Delivered real-time monitoring dashboard that reduced network diagnostic time
+  \end{itemize}
+\end{itemize}
+\techstack{C++, Python, Streamlit}
+}
+
+\section{Education}
+
+\cventry{2015--2021}{Master in Electrical and Computer Engineering}{Instituto Superior Técnico}{Lisbon, Portugal}{}{
+\begin{itemize}
+\item Major in Computer Science and Minor in Systems, Decision and Control
+\item Master's Thesis: `Automatic sampling of water content in the soil using lysimeters''
+  \begin{itemize}
+  \item Designed and developed the hardware and software of a device capable of automatically extracting soil water samples for monitoring soil quality and pollution levels
+  \item Successfully scaled the solution for deployment throughout Portugal
+  \end{itemize}
+\end{itemize}
+\techstack{C++, Python, Flask, SQLite, Embedded Systems, IoT}
+}
+
+\section{Projects}
+
+\cvitem{JEEC Student}{
+Developed a web application for the JEEC job fair, allowing students to register for workshops and activities and interact with the companies attending the fair. Features included a point reward system for attending activities and inviting other students, live chat functionality, and a comprehensive back office for companies and admins to manage the event.
+\techstack{Python, Flask, PostgreSQL, Vue.js, Rocket Chat, Nginx, Docker}
+}
+
+\cvitem{Spensor}{
+Developed a wearable device and interactive car racing video game that captures real-time physical activity data from users and converts it into game controls and application inputs.
+\techstack{C++, Python, Pygame}
+}
+
+\section{Languages}
+
+\cvitemwithcomment{Portuguese}{Native}{}
+\cvitemwithcomment{English}{Fluent}{Conversational and written}
+\cvitemwithcomment{Spanish}{Intermediate}{Basic conversation}
+
+\section{References}
+
+\cvitem{Nortech AI}{\href{https://nortech.ai/}{https://nortech.ai/}}
+
+\cvitem{Unbabel}{\href{https://unbabel.com/}{https://unbabel.com/}}
+
+\cvitem{Infinera}{\href{https://www.nokia.com/optical-networks/infinera/}{https://www.nokia.com/optical-networks/infinera/}}
+
+\cvitem{JEEC}{\href{https://jeec.ist/en}{https://jeec.ist/en}}
+
+\end{document}
